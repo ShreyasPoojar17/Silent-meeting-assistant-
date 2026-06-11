@@ -1,6 +1,9 @@
 Silent Meeting Assistant
 
 working link : https://chatbot.getmindpal.com/silent-meeting-assistant-lqa
+
+
+
 Overview
 Silent Meeting Assistant is an AI-powered real-time meeting companion that helps professionals during online or offline meetings. It listens to meeting conversations, converts speech into text,  the discussion, and provides intelligent suggestions, responses, summaries, and action items without interrupting the meeting flow.
 The application is designed for sales representatives, project managers, consultants, customer support teams, recruiters, and business professionals who need instant assistance during conversations.
